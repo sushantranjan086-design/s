@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>My Portfolio</h1>
+
+<nav>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#todo">To-Do</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- About -->
+
+<section id="about">
+<h2>About</h2>
+<p>Hello! I am a Web Developer.</p>
+
+<h3>Skills</h3>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Responsive Personal Portfolio.</p>
+</div>
+
+<div class="card">
+<h3>To-Do App</h3>
+<p>Local Storage Based Task Manager.</p>
+</div>
+
+<div class="card">
+<h3>Product Listing</h3>
+<p>Filtering and Sorting Products.</p>
+</div>
+
+</section>
+
+<!-- ToDo -->
+
+<section id="todo">
+
+<h2>To-Do List</h2>
+
+<input type="text" id="taskInput" placeholder="Enter Task">
+
+<button onclick="addTask()">Add</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+<!-- Product -->
+
+<section id="products">
+
+<h2>Products</h2>
+
+<select id="filter" onchange="displayProducts()">
+<option value="All">All</option>
+<option value="Sports">Sports</option>
+<option value="Fashion">Fashion</option>
+</select>
+
+<select id="sort" onchange="displayProducts()">
+<option value="default">Sort</option>
+<option value="price">Price</option>
+<option value="rating">Rating</option>
+</select>
+
+<div id="productList"></div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<form>
+
+<input type="text" placeholder="Name"><br><br>
+
+<input type="email" placeholder="Email"><br><br>
+
+<textarea placeholder="Message"></textarea><br><br>
+
+<button>Send</button>
+
+</form>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
